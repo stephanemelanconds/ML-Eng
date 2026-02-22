@@ -122,6 +122,7 @@ if __name__ == "__main__":
     file_path = 'taxi-rides.csv'
     if os.path.exists(file_path):
         df = pd.read_csv(file_path)
+        print(df.head())
     else:
         logging.info('Simulating ride data')
         df = simulate_ride_data()

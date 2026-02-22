@@ -75,6 +75,7 @@ marshmallow==3.19.0
 matplotlib==3.7.1
 matplotlib-inline==0.1.6
 mistune==2.0.5
+mlflow==2.9.2
 more-itertools==9.1.0
 msgpack==1.0.5
 multidict==6.0.4
@@ -150,6 +151,6 @@ webargs==8.2.0
 webcolors==1.12
 webencodings==0.5.1
 websocket-client==1.5.1
-xattr==0.10.1
 yarl==1.8.2
 zipp==3.15.0
+wheel
